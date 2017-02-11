@@ -1,0 +1,3 @@
+Welcome to the p5.dimensions.js wiki!
+
+If you want to get started straight away, and know how to use libraries, the file you need is [here](https://github.com/Smilebags/p5.dimensions.js/blob/master/libraries/p5.dimensions.js)! You can download that, add it to your project and get started straight away. If you'd like more of a summary of how to use this library, visit the repo's [homepage](https://smilebags.github.io/p5.dimensions.js/ ).
